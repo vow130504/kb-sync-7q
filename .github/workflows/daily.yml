@@ -1,0 +1,25 @@
+# Daily scheduler: free on GitHub Actions, logs + run summary are public on a public repo.
+name: Daily sync
+on:
+  schedule: [{ cron: "0 1 * * *" }]   # 01:00 UTC = 08:00 Vietnam
+  workflow_dispatch: {}
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t kb-sync .
+      - run: |
+          mkdir -p artifacts && chmod 777 artifacts
+          docker run --rm -e API_KEY="${{ secrets.GEMINI_API_KEY }}" -e FILE_SEARCH_STORE="${{ secrets.FILE_SEARCH_STORE }}" \
+            -v "$PWD/artifacts:/app/artifacts" kb-sync main.py
+      - name: Publish run summary on the job page
+        if: always()
+        run: |
+          echo '### Last sync' >> "$GITHUB_STEP_SUMMARY"
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          cat artifacts/last_run.json >> "$GITHUB_STEP_SUMMARY" || echo '{"error": "no summary"}' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: last-run, path: artifacts/ }

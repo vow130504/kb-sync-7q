@@ -1,6 +1,5 @@
 from types import SimpleNamespace as NS
 
-import kbsync.sync as sync_mod
 from kbsync.markdown import Doc
 from kbsync.sync import FileSearchSync, build_plan, estimate_chunks
 
@@ -59,7 +58,7 @@ def article_ids(client):
 
 
 def test_end_to_end_delta(monkeypatch):
-    monkeypatch.setattr(sync_mod, "UPLOAD_DELAY_S", 0)
+    monkeypatch.setenv("UPLOAD_DELAY_S", "0")
     client = FakeGemini()
     s = FileSearchSync(client)
     docs = [mkdoc("1", "a"), mkdoc("2", "b")]

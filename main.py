@@ -18,6 +18,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
+from kbsync.config import env_int
 from kbsync.markdown import article_to_doc, filename_for
 from kbsync.scraper import fetch_articles
 from kbsync.sync import FileSearchSync, build_plan, estimate_chunks
@@ -27,7 +28,7 @@ log = logging.getLogger("kb-sync")
 
 def parse_args(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--limit", type=int, default=int(os.getenv("ARTICLE_LIMIT", "0")) or None)
+    p.add_argument("--limit", type=int, default=env_int("ARTICLE_LIMIT", 0) or None)
     p.add_argument("--locale", default=os.getenv("LOCALE", "en-us"))
     p.add_argument("--out-dir", default=os.getenv("OUT_DIR", "articles"))
     p.add_argument("--artifact", default=os.getenv("ARTIFACT_PATH", "artifacts/last_run.json"))

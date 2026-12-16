@@ -9,17 +9,23 @@ from __future__ import annotations
 import io
 import logging
 import math
-import os
 import time
 from dataclasses import dataclass, field
 
+from .config import env_float, env_int
 from .markdown import Doc
 
 log = logging.getLogger(__name__)
 
-MAX_CHUNK_TOKENS = int(os.getenv("CHUNK_MAX_TOKENS", "500"))
-CHUNK_OVERLAP_TOKENS = int(os.getenv("CHUNK_OVERLAP_TOKENS", "100"))
-UPLOAD_DELAY_S = float(os.getenv("UPLOAD_DELAY_S", "1.0"))  # be gentle with free-tier rate limits
+
+
+def chunk_settings() -> tuple[int, int]:
+    """(max tokens per chunk, overlap tokens), read at call time so .env values apply."""
+    return env_int("CHUNK_MAX_TOKENS", 500), env_int("CHUNK_OVERLAP_TOKENS", 100)
+
+
+def upload_delay_s() -> float:
+    return env_float("UPLOAD_DELAY_S", 1.0)  # be gentle with free-tier rate limits
 
 
 def estimate_tokens(text: str) -> int:
@@ -29,11 +35,12 @@ def estimate_tokens(text: str) -> int:
 
 def estimate_chunks(text: str) -> int:
     """Chunks the white-space chunker will roughly produce for this text."""
+    max_tokens, overlap = chunk_settings()
     n = estimate_tokens(text)
-    if n <= MAX_CHUNK_TOKENS:
+    if n <= max_tokens:
         return 1
-    step = MAX_CHUNK_TOKENS - CHUNK_OVERLAP_TOKENS
-    return 1 + math.ceil((n - MAX_CHUNK_TOKENS) / step)
+    step = max_tokens - overlap
+    return 1 + math.ceil((n - max_tokens) / step)
 
 
 @dataclass
@@ -91,6 +98,7 @@ class FileSearchSync:
 
     def _upload(self, doc: Doc) -> int:
         buf = io.BytesIO(doc.markdown.encode("utf-8"))
+        max_tokens, overlap = chunk_settings()
         op = self.client.file_search_stores.upload_to_file_search_store(
             file_search_store_name=self.store,
             file=buf,
@@ -104,8 +112,8 @@ class FileSearchSync:
                 ],
                 "chunking_config": {
                     "white_space_config": {
-                        "max_tokens_per_chunk": MAX_CHUNK_TOKENS,
-                        "max_overlap_tokens": CHUNK_OVERLAP_TOKENS,
+                        "max_tokens_per_chunk": max_tokens,
+                        "max_overlap_tokens": overlap,
                     }
                 },
             },
@@ -130,11 +138,12 @@ class FileSearchSync:
         """
         to_upload = plan.add + [d for d, _ in plan.update]
         chunks = 0
+        delay = upload_delay_s()
         t0 = time.time()
         for i, doc in enumerate(to_upload, 1):
             chunks += self._upload(doc)
             log.info("[%d/%d] indexed %s", i, len(to_upload), doc.filename)
-            time.sleep(UPLOAD_DELAY_S)
+            time.sleep(delay)
         log.info("uploaded %d files in %.1fs", len(to_upload), time.time() - t0)
         for _doc, old in plan.update:
             self._delete(old)

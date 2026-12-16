@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support bot</title>
+<style>
+ body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;color:#1d2433}
+ h1{font-size:1.3rem} #log{display:flex;flex-direction:column;gap:.6rem;margin:1rem 0}
+ .m{padding:.7rem .9rem;border-radius:10px;white-space:pre-wrap;line-height:1.45}
+ .u{align-self:flex-end;background:#2f6fed;color:#fff;max-width:80%} .b{background:#f1f3f7}
+ form{display:flex;gap:.5rem} input{flex:1;padding:.7rem;border:1px solid #ccd;border-radius:8px}
+ button{padding:.7rem 1.1rem;border:0;border-radius:8px;background:#2f6fed;color:#fff;cursor:pointer}
+ a{color:#2f6fed}
+</style></head><body>
+<h1>Support bot</h1>
+<div id="log"><div class="m b">Hi! Ask me anything from the help center, e.g. "How do I add a YouTube video?"</div></div>
+<form id="f"><input id="q" placeholder="Type a question..." autocomplete="off" required><button>Send</button></form>
+<script>
+let history = [];
+const log = document.getElementById('log'), q = document.getElementById('q');
+const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const linkify = s => esc(s).replace(/(https?:\/\/[^\s)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+function add(text, cls){ const d=document.createElement('div'); d.className='m '+cls; d.innerHTML=linkify(text); log.append(d); d.scrollIntoView(); return d; }
+document.getElementById('f').onsubmit = async e => {
+  e.preventDefault(); const text=q.value.trim(); if(!text) return; q.value='';
+  add(text,'u'); const wait=add('…','b');
+  try{
+    const r = await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:text,history})});
+    if(!r.ok) throw new Error(r.status); const j=await r.json(); history.push({role:'user',text},{role:'model',text:j.answer}); history=history.slice(-10); wait.innerHTML=linkify(j.answer);
+  }catch(err){ wait.textContent='Error: '+err.message; }
+};
+</script></body></html>

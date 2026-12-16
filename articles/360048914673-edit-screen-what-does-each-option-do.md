@@ -64,7 +64,7 @@ Click a section's name to open it.
 
 ![Operational Schedule and Background Music sections with the schedule edit button highlighted](https://support.optisigns.com/hc/article_attachments/58472009864467)
 
-**Operational Schedule** sets when the device and TV turn on and off, the volume and brightness, and when the device downloads new content. Screens use **Every day 04:00AM - 11:59PM** by default. Choose **None** for no schedule, pick one of your own schedules, or choose **+ New** to build one. Click the pencil button to edit the selected schedule. Custom schedules need the Pro Plus plan. To learn more, see [How To Create and Use Operational Schedules (HDMI-CEC, RS-232)](https://support.optisigns.com/hc/en-us/articles/28598173096723).
+**Operational Schedule** sets when the device and TV turn on and off, the volume and brightness, and when the device downloads new content. Screens use **Every day 04:00AM - 11:59PM** by default. Choose **None** for no schedule, pick one of your own schedules, or choose **+ New** to build one. Click the pencil button to edit the selected schedule. Custom schedules need the Pro Plus plan. To learn more, see [How To Create and Use Operational Schedules (HDMI-CEC, RS-232)](28598173096723-how-to-create-and-use-operational-schedules-hdmi-cec-rs-232.md).
 
 Operational Schedule isn't available on Roku, Apple TV or Samsung Tizen smart TVs. It does work on Samsung commercial displays (SSSP).
 
@@ -83,12 +83,12 @@ Click **Advanced** to see more ways to set up the screen.
 - **Functional Location** - The part of your account this screen belongs to, such as a store or a floor. Click **Change** to pick one.
 - **Location** - The screen's address. It places the screen on the Screens map.
 - **Background Type** - What shows behind your content when it doesn't fill the screen: **Default**, **Color**, **Image** or **Transparent**.
-- **Content Tag Rule** - Controls which items in a playlist play on this screen. A single asset assigned straight to the screen always plays. See [How to Use Content Tags in The Playlist](https://support.optisigns.com/hc/en-us/articles/20879903340947).
-- **Sync Play** - Keeps playback in step across your screens. Not on Roku. See [Synchronized Playback (Sync Play) Feature](https://support.optisigns.com/hc/en-us/articles/4412065189267).
+- **Content Tag Rule** - Controls which items in a playlist play on this screen. A single asset assigned straight to the screen always plays. See [How to Use Content Tags in The Playlist](20879903340947-how-to-use-content-tags-in-the-playlist.md).
+- **Sync Play** - Keeps playback in step across your screens. Not on Roku. See [Synchronized Playback (Sync Play) Feature](4412065189267-synchronized-playback-sync-play-feature.md).
 - **Video Player** - Which video player to use. Linux players only.
 - **Show Downloading Status** - Shows progress on the screen while content downloads.
 - **Preload Assets in Playlist** - Loads the next items in a playlist in the background, for smoother playback. If your web pages have animations or live content, you may want to turn this off. Not on Roku or web-based players.
-- **Show Offline Indicator** - Shows an icon on the screen when it loses its internet connection. Not on Roku, BrightSign or LG webOS Signage. See [Show Offline Indicator Feature](https://support.optisigns.com/hc/en-us/articles/12498801963027).
+- **Show Offline Indicator** - Shows an icon on the screen when it loses its internet connection. Not on Roku, BrightSign or LG webOS Signage. See [Show Offline Indicator Feature](12498801963027-show-offline-indicator-feature.md).
 - **Mute** - Turns off the sound. Not on the Amazon Signage Stick.
 
 ### Remote Commands
@@ -106,7 +106,7 @@ Click the arrow at the end of the row for more commands, such as **Refresh & Rel
 
 ![Remote command buttons with the arrow for more commands open](https://support.optisigns.com/hc/article_attachments/58472009865491)
 
-Which commands you see depends on the device and your plan. The full set is for OptiSigns players, and some commands, like **Send HDMI CEC** and **Install APK**, are for Android devices only. To learn more, see [Remotely Control and Command OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/360055486554).
+Which commands you see depends on the device and your plan. The full set is for OptiSigns players, and some commands, like **Send HDMI CEC** and **Install APK**, are for Android devices only. To learn more, see [Remotely Control and Command OptiSigns Devices](360055486554-remotely-control-and-command-optisigns-devices.md).
 
 ---
 
@@ -121,22 +121,22 @@ Click **More** below the remote command buttons for the rest of the settings.
 | **NOTE** |
 | Settings with an **Activate** button take effect as soon as you confirm. You don't need to click **Save** for them. |
 
-- **Lock Down** - Hides the OptiSigns menu and controls on the screen, so viewers can't change anything or close the app. Viewers can still use a kiosk app. Once it's active, you can enter an unlock password in **Set unlock password**. Not on Roku. See [Enabling Lock Down Mode on Touch Screen Devices](https://support.optisigns.com/hc/en-us/articles/30310366838803).
-- **Playback Control** - Lets viewers move forward, back or pause the playlist. Once it's active, you can set a timeout and choose whether videos autoplay and a navigation bar shows. Not on Roku. See [Manually Control Playlist Playback with OptiSigns](https://support.optisigns.com/hc/en-us/articles/4416704273811).
+- **Lock Down** - Hides the OptiSigns menu and controls on the screen, so viewers can't change anything or close the app. Viewers can still use a kiosk app. Once it's active, you can enter an unlock password in **Set unlock password**. Not on Roku. See [Enabling Lock Down Mode on Touch Screen Devices](30310366838803-enabling-lock-down-mode-on-touch-screen-devices.md).
+- **Playback Control** - Lets viewers move forward, back or pause the playlist. Once it's active, you can set a timeout and choose whether videos autoplay and a navigation bar shows. Not on Roku. See [Manually Control Playlist Playback with OptiSigns](4416704273811-manually-control-playlist-playback-with-optisigns.md).
 - **Use External Storage** - Saves content to a USB drive or other storage. Leave the path empty to detect the drive automatically. Android devices and the Windows, Mac and Linux players.
-- **Proof of Play** - Sends playback data for proof of play reports. Not on Roku or the Web Player. See [Advanced: Proof of Play (or Playback Report)](https://support.optisigns.com/hc/en-us/articles/360058936513).
+- **Proof of Play** - Sends playback data for proof of play reports. Not on Roku or the Web Player. See [Advanced: Proof of Play (or Playback Report)](360058936513-advanced-proof-of-play-or-playback-report.md).
 - **Preload Playlist** - A playlist the device downloads in the background, so it plays at once when you switch to it. Not on Roku or web-based players.
 - **Brightness** - Sets the screen's brightness, from 0 to 100%.
 - **Volume** - Sets the volume, from 0 to 100%. Not on Apple TV or the Amazon Signage Stick.
 
 ![Lower half of More settings on a Pro Player, with the Polling Interval button highlighted](https://support.optisigns.com/hc/article_attachments/58472009870227)
 
-- **Remote Control** - Lets you see and control the screen from the portal. Windows and Linux players and OptiSigns Android players. See [Remotely Control and Command OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/360055486554).
+- **Remote Control** - Lets you see and control the screen from the portal. Windows and Linux players and OptiSigns Android players. See [Remotely Control and Command OptiSigns Devices](360055486554-remotely-control-and-command-optisigns-devices.md).
 - **Allow Remote Support** - Lets OptiSigns support restart, update and configure the device to fix issues, without asking you to approve each change. Choose **On**, **Off** or **Use Account Default**. It appears only on devices that are connected for remote support.
 - **AI Add-on** - Turns on Audience Intelligence with an OptiSigns AI camera, to measure who watches your screens. Android devices and the Windows and Linux players. See [Audience Intelligence (AI Camera) FAQs](360058259834-audience-intelligence-ai-camera-faqs.md).
 - **Sensor Add-on** - Measures the impact of your screens with an OptiSigns IoT Sensor. The Windows, Mac and Linux players, BrightSign, the ChromeOS app and OptiSigns Android players. See [OptiSigns IoT Sensor Add-on - Quick Start](13097501958291-optisigns-iot-sensor-add-on-quick-start.md).
-- **External COM** - Connects the device to other equipment over a COM port. Not on Roku, Apple TV or web-based players. See [Event Logging and Analytics for External Communication (RS-232)](https://support.optisigns.com/hc/en-us/articles/17342932920211).
-- **Video Wall** - Joins screens into one video wall. Once it's active, click **Change** to pick a layout, and **Identify** to show the port labels on the screens. OptiSigns Pro, Pro Max and Pro Gen5 players only. See [Making a Video Wall with OptiSigns (Video Wall App)](https://support.optisigns.com/hc/en-us/articles/33382537925267).
+- **External COM** - Connects the device to other equipment over a COM port. Not on Roku, Apple TV or web-based players. See [Event Logging and Analytics for External Communication (RS-232)](17342932920211-event-logging-and-analytics-for-external-communication-rs-232.md).
+- **Video Wall** - Joins screens into one video wall. Once it's active, click **Change** to pick a layout, and **Identify** to show the port labels on the screens. OptiSigns Pro, Pro Max and Pro Gen5 players only. See [Making a Video Wall with OptiSigns (Video Wall App)](33382537925267-making-a-video-wall-with-optisigns-video-wall-app.md).
 
 ### Polling and Heartbeat Intervals
 
@@ -172,7 +172,7 @@ Click the info icon to open **Device Info**. It lists all of the device's detail
 The buttons at the bottom of Edit Screen apply your changes.
 
 - **?** - Opens this article.
-- **Preview** - See your new content before you save it. See [How to Preview a Screen](https://support.optisigns.com/hc/en-us/articles/360035739414).
+- **Preview** - See your new content before you save it. See [How to Preview a Screen](360035739414-how-to-preview-a-screen.md).
 - **Close** - Leave without saving. If you made changes, you'll be asked to keep editing or discard them.
 - **Schedule** - Pick a date and time for new content to go live, instead of right away. It's available after you change what the screen plays.
 - **Save** - Apply your changes.
@@ -187,7 +187,7 @@ Click the arrow next to **Save** for more commands.
 
 On OptiSigns players, these are the only three commands here. The rest are in the arrow at the end of the remote command buttons under **Advanced**. On other devices, this menu may list more commands.
 
-To learn more about scheduling content, see [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853).
+To learn more about scheduling content, see [Creating and Using Schedules with OptiSigns](360016981853-creating-and-using-schedules-with-optisigns.md).
 
 ---
 
@@ -200,10 +200,10 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 ## Related Articles
 
 - [Why Does My Screen Show as "Offline" on the Web Portal?](360016484473-why-does-my-screen-show-as-offline-on-the-web-portal.md)
-- [Show Offline Indicator Feature](https://support.optisigns.com/hc/en-us/articles/12498801963027?ref=related)
-- [How To Create and Use Operational Schedules (HDMI-CEC, RS-232)](https://support.optisigns.com/hc/en-us/articles/28598173096723?ref=related)
-- [Remotely Control and Command OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/360055486554?ref=related)
-- [Synchronized playback (Sync Play) feature](https://support.optisigns.com/hc/en-us/articles/4412065189267?ref=related)
+- [Show Offline Indicator Feature](12498801963027-show-offline-indicator-feature.md)
+- [How To Create and Use Operational Schedules (HDMI-CEC, RS-232)](28598173096723-how-to-create-and-use-operational-schedules-hdmi-cec-rs-232.md)
+- [Remotely Control and Command OptiSigns Devices](360055486554-remotely-control-and-command-optisigns-devices.md)
+- [Synchronized playback (Sync Play) feature](4412065189267-synchronized-playback-sync-play-feature.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do

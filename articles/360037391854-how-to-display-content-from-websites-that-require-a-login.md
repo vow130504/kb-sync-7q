@@ -19,11 +19,11 @@ Here's how to decide what method to use:
 
 If there is a dedicated OptiSigns app for the service, simply use that app. This is the easiest and most reliable option.
 
-If there's no dedicated app, and the site has a normal login page, use [**Web Scripting**](https://support.optisigns.com/hc/en-us/articles/1500012522362). You'll need a Pro Plus plan for this.
+If there's no dedicated app, and the site has a normal login page, use [**Web Scripting**](1500012522362-how-to-use-the-web-scripting-app.md). You'll need a Pro Plus plan for this.
 
-If the login process requieres multi-factor authentication (MFA) on several screens, you have a mix of device types, or the report is slow to load, use [**Secured Dashboard**](https://support.optisigns.com/hc/en-us/articles/19589190970771).
+If the login process requieres multi-factor authentication (MFA) on several screens, you have a mix of device types, or the report is slow to load, use [**Secured Dashboard**](19589190970771-how-to-use-secured-dashboard-app.md).
 
-The site asks for a username and password in a browser pop-up, use the [**Website app**](https://support.optisigns.com/hc/en-us/articles/360016382473) with the sign-in details in the URL.
+The site asks for a username and password in a browser pop-up, use the [**Website app**](360016382473-how-to-use-the-website-app-and-display-urls-on-optisigns.md) with the sign-in details in the URL.
 
 Let's get started.
 
@@ -35,8 +35,8 @@ Let's get started.
 - Website app, and most dedicated apps - [**Standard Plan** or higher](https://www.optisigns.com/pricing)
 - Web Scripting and Secured Dashboard - [**Pro Plus Plan** or higher](https://www.optisigns.com/pricing)
 - An account on the website or service you want to display
-- An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
-- A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
+- An [OptiSigns-enabled device](360021855653-what-hardware-and-devices-are-supported.md)
+- A screen, set up and paired with OptiSigns ([see our Getting Started guide](18823504383891-optisigns-getting-started-guide.md))
 
 ---
 
@@ -56,31 +56,31 @@ Dedicated apps include:
 
 **Project and work management**
 
-- [Jira](https://support.optisigns.com/hc/en-us/articles/360037416494)
-- [Trello](https://support.optisigns.com/hc/en-us/articles/360050244454)
-- [Asana](https://support.optisigns.com/hc/en-us/articles/1500002233221)
-- [Monday.com](https://support.optisigns.com/hc/en-us/articles/11032964830227)
-- [Notion](https://support.optisigns.com/hc/en-us/articles/5119724468371)
-- [Smartsheet](https://support.optisigns.com/hc/en-us/articles/8399990754195)
-- [Airtable](https://support.optisigns.com/hc/en-us/articles/9392587446675)
-- [Zendesk](https://support.optisigns.com/hc/en-us/articles/360060919453)
+- [Jira](360037416494-how-to-use-the-jira-app.md)
+- [Trello](360050244454-how-to-use-the-trello-app.md)
+- [Asana](1500002233221-how-to-use-the-asana-app.md)
+- [Monday.com](11032964830227-how-to-use-the-monday-com-app.md)
+- [Notion](5119724468371-how-to-use-the-notion-app.md)
+- [Smartsheet](8399990754195-how-to-display-a-smartsheet-report-on-optisigns.md)
+- [Airtable](9392587446675-how-to-use-airtable-with-optisigns.md)
+- [Zendesk](360060919453-how-to-use-the-zendesk-app.md)
 
 **Dashboards and reports** (Pro Plus Plan or higher)
 
-- [Salesforce](https://support.optisigns.com/hc/en-us/articles/55895814798739)
-- [Tableau](https://support.optisigns.com/hc/en-us/articles/39250660729747)
-- [Power BI](https://support.optisigns.com/hc/en-us/articles/360024859713)
-- [Looker Studio (Data Studio)](https://support.optisigns.com/hc/en-us/articles/360052088413)
-- [Grafana](https://support.optisigns.com/hc/en-us/articles/55447693635731)
-- [Databricks](https://support.optisigns.com/hc/en-us/articles/53952018650515)
-- [Snowflake](https://support.optisigns.com/hc/en-us/articles/53028011485715)
+- [Salesforce](55895814798739-how-to-display-salesforce-dashboards-and-reports-on-optisigns.md)
+- [Tableau](39250660729747-how-to-use-the-tableau-app.md)
+- [Power BI](360024859713-how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns.md)
+- [Looker Studio (Data Studio)](360052088413-how-to-use-the-data-studio-app.md)
+- [Grafana](55447693635731-how-to-display-grafana-dashboards-on-optisigns.md)
+- [Databricks](53952018650515-how-to-display-databricks-dashboards-on-optisigns.md)
+- [Snowflake](53028011485715-how-to-display-a-snowflake-dashboard-with-optisigns.md)
 
 **Microsoft 365 and Google**
 
-- [SharePoint](https://support.optisigns.com/hc/en-us/articles/4414539282067)
-- [Excel Online](https://support.optisigns.com/hc/en-us/articles/4529298306963)
-- [PowerPoint Online](https://support.optisigns.com/hc/en-us/articles/4414355658899)
-- [Google Sheets](https://support.optisigns.com/hc/en-us/articles/360056977214)
+- [SharePoint](4414539282067-displaying-sharepoint-sites-on-optisigns.md)
+- [Excel Online](4529298306963-how-to-use-microsoft-excel-online-with-optisigns.md)
+- [PowerPoint Online](4414355658899-how-to-use-microsoft-powerpoint-with-optisigns.md)
+- [Google Sheets](360056977214-how-to-use-google-sheets-with-optisigns.md)
 
 Follow the article for your app to set it up.
 
@@ -100,7 +100,7 @@ The Web Scripting app settings will open. Paste your recorded steps into **Recor
 
 ![Web Scripting app form showing the Name, Master Password, Recorded Script and 2FA fields](https://support.optisigns.com/hc/article_attachments/56488885506579)
 
-To record your steps and fill in each field, follow our guide: [How to use the Web Scripting App](https://support.optisigns.com/hc/en-us/articles/1500012522362).
+To record your steps and fill in each field, follow our guide: [How to use the Web Scripting App](1500012522362-how-to-use-the-web-scripting-app.md).
 
 |  |
 | --- |
@@ -125,13 +125,13 @@ The Secured Dashboard app settings will open. Enter a **Name** and paste your re
 
 ![Secured Dashboard app form showing the Name and Recorded Script fields](https://support.optisigns.com/hc/article_attachments/56488885510419)
 
-For the full steps, follow our guide: [How to use Secured Dashboard App](https://support.optisigns.com/hc/en-us/articles/19589190970771).
+For the full steps, follow our guide: [How to use Secured Dashboard App](19589190970771-how-to-use-secured-dashboard-app.md).
 
 ---
 
 ## Websites With a Browser Sign-In Pop-up
 
-Some websites ask for your username and password in a small browser pop-up, rather than on a login page. For these, you can add your sign-in details to the start of the URL in the [Website app](https://support.optisigns.com/hc/en-us/articles/360016382473), in this form:
+Some websites ask for your username and password in a small browser pop-up, rather than on a login page. For these, you can add your sign-in details to the start of the URL in the [Website app](360016382473-how-to-use-the-website-app-and-display-urls-on-optisigns.md), in this form:
 
 https://username:password@www.example.com/
 
@@ -146,7 +146,7 @@ https://username:password@www.example.com/
 
 ## Signing In on the Device
 
-You can also show a login page in the [Website app](https://support.optisigns.com/hc/en-us/articles/360016382473), then connect a mouse and keyboard to the device and sign in there. On a Fire TV Stick, you can connect them with a [USB hub adaptor](360016174554-how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks.md).
+You can also show a login page in the [Website app](360016382473-how-to-use-the-website-app-and-display-urls-on-optisigns.md), then connect a mouse and keyboard to the device and sign in there. On a Fire TV Stick, you can connect them with a [USB hub adaptor](360016174554-how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks.md).
 
 We recommend this only as a last resort:
 
@@ -160,11 +160,11 @@ If you can, use one of the options above instead.
 
 ## Related Articles
 
-- [How to use the Web Scripting App](https://support.optisigns.com/hc/en-us/articles/1500012522362?ref=related)
-- [How to use Secured Dashboard App](https://support.optisigns.com/hc/en-us/articles/19589190970771?ref=related)
-- [How to use OptiSigns Screen Capture app](https://support.optisigns.com/hc/en-us/articles/6086986017299?ref=related)
-- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473?ref=related)
-- [How to Install a Root Certificate and Display an Internal Website on Screens](https://support.optisigns.com/hc/en-us/articles/35184720136595?ref=related)
+- [How to use the Web Scripting App](1500012522362-how-to-use-the-web-scripting-app.md)
+- [How to use Secured Dashboard App](19589190970771-how-to-use-secured-dashboard-app.md)
+- [How to use OptiSigns Screen Capture app](6086986017299-how-to-use-optisigns-screen-capture-app.md)
+- [How to Use the Website App and Display URLs on OptiSigns](360016382473-how-to-use-the-website-app-and-display-urls-on-optisigns.md)
+- [How to Install a Root Certificate and Display an Internal Website on Screens](35184720136595-how-to-install-a-root-certificate-and-display-an-internal-website-on-screens.md)
 
 ### That’s all!
 

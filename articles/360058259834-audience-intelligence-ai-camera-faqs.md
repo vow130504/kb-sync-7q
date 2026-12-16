@@ -30,7 +30,7 @@ OptiSigns AI Camera can be used for:
 - **Dynamic Content Adaptation -** Change what content displays based on the detected gender of the person in front of your sign
 - **Data Collection and Analysis -** Gather demographic data in real-time based on people looking at your sign
 
-To set up the OptiSigns AI Camera, follow the [quick start guide here.](https://support.optisigns.com/hc/en-us/articles/27690296225555)
+To set up the OptiSigns AI Camera, follow the [quick start guide here.](27690296225555-ai-camera-app-quick-start.md)
 
 ---
 
@@ -92,7 +92,7 @@ To run Audience Intelligence, you’ll need:
 
 In order to upgrade your plan to Engage, click [here](https://www.optisigns.com/pricing).
 
-To configure the **AI Camera application**, follow [this guide](https://support.optisigns.com/hc/en-us/articles/27690296225555).
+To configure the **AI Camera application**, follow [this guide](27690296225555-ai-camera-app-quick-start.md).
 
 For the AI Detection program:
 
@@ -109,11 +109,11 @@ The Audience Intelligence feature is part of our **Engage** subscription plan, w
 
 ## Related Articles
 
-- [AI Camera App - Quick Start](https://support.optisigns.com/hc/en-us/articles/27690296225555?ref=related)
+- [AI Camera App - Quick Start](27690296225555-ai-camera-app-quick-start.md)
 - [OptiSigns IoT Sensor Add-on - Quick Start](13097501958291-optisigns-iot-sensor-add-on-quick-start.md)
-- [How to run OptiSigns AI Add-on on start up in Windows](https://support.optisigns.com/hc/en-us/articles/360058345334?ref=related)
-- [How to manually install & activate OptiSigns AI Add-on on Linux or Raspberry Pi](https://support.optisigns.com/hc/en-us/articles/360060676993?ref=related)
-- [Advanced: Proof of Play (or Playback report)](https://support.optisigns.com/hc/en-us/articles/360058936513?ref=related)
+- [How to run OptiSigns AI Add-on on start up in Windows](360058345334-how-to-run-optisigns-ai-add-on-on-start-up-in-windows.md)
+- [How to manually install & activate OptiSigns AI Add-on on Linux or Raspberry Pi](360060676993-how-to-manually-install-activate-optisigns-ai-add-on-on-linux-or-raspberry-pi.md)
+- [Advanced: Proof of Play (or Playback report)](360058936513-advanced-proof-of-play-or-playback-report.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/360058259834-Audience-Intelligence-AI-Camera-FAQs

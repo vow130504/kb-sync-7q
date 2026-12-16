@@ -19,7 +19,7 @@ OptiSigns runs on new VegaOS FireStick models, but with some restrictions. The a
 
 **FireOS 8 (2023-2025) Model autostart:**
 
-If you already have a newer model and still want to try to use it, and you can handle ADB via USB commands, [please follow this guide to enable](https://support.optisigns.com/hc/en-us/articles/23274673797139-How-to-enable-auto-start-on-the-Amazon-Fire-TV-Stick-4K-Gen-2s-2023-model) ADB and autostart for your device.
+If you already have a newer model and still want to try to use it, and you can handle ADB via USB commands, [please follow this guide to enable](23274673797139-how-to-enable-auto-start-on-fireos-8-devices-like-amazon-fire-tv-stick-4k-gen-2.md) ADB and autostart for your device.
 
 **Networking: (This is the most common issue)**
 
@@ -28,7 +28,7 @@ If you already have a newer model and still want to try to use it, and you can h
   - Try different network (bring the device home or to another location)
 - Other networking check:
   - Check internet connection - open side menu -> Troubleshooting. Check see if device is connected to our servers. Without connection device cannot receive files, content updates
-    - [Reference of the Troubleshooting page of the OptiSigns app](https://support.optisigns.com/hc/en-us/articles/36501302096915)
+    - [Reference of the Troubleshooting page of the OptiSigns app](36501302096915-how-to-access-the-troubleshooting-page-of-the-optisigns-player.md)
   - If you have firewalls, make sure our [servers are whitelisted.](360047275934-whitelist-optisigns-ip-addresses-ports.md)
 
 **Performance, Freezing:**
@@ -64,9 +64,9 @@ Lastly, you can try [Factory Reset the device](360016174554-how-to-set-up-and-ma
 
 ## Related Articles
 
-- [How to enable auto-start on FireOS 8 devices like Amazon Fire TV Stick 4K Gen 2 (2023 model)](https://support.optisigns.com/hc/en-us/articles/23274673797139?ref=related)
+- [How to enable auto-start on FireOS 8 devices like Amazon Fire TV Stick 4K Gen 2 (2023 model)](23274673797139-how-to-enable-auto-start-on-fireos-8-devices-like-amazon-fire-tv-stick-4k-gen-2.md)
 - [How to Set Up and Manage OptiSigns on Amazon FireTV and Firesticks](360016174554-how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks.md)
-- [How to access the Troubleshooting page of the OptiSigns Player](https://support.optisigns.com/hc/en-us/articles/36501302096915?ref=related)
+- [How to access the Troubleshooting page of the OptiSigns Player](36501302096915-how-to-access-the-troubleshooting-page-of-the-optisigns-player.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide

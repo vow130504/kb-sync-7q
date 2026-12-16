@@ -24,9 +24,9 @@ If you have any additional questions, concerns or any feedback about OptiSigns, 
 
 - [Whitelist OptiSigns IP Addresses & Ports](360047275934-whitelist-optisigns-ip-addresses-ports.md)
 - [Why Does My Screen Show as "Offline" on the Web Portal?](360016484473-why-does-my-screen-show-as-offline-on-the-web-portal.md)
-- [Show Offline Indicator Feature](https://support.optisigns.com/hc/en-us/articles/12498801963027?ref=related)
-- [OptiStick Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/40147900639891?ref=related)
-- [How to get the MAC Address on your media player](https://support.optisigns.com/hc/en-us/articles/8099928867475?ref=related)
+- [Show Offline Indicator Feature](12498801963027-show-offline-indicator-feature.md)
+- [OptiStick Troubleshooting Guide](40147900639891-optistick-troubleshooting-guide.md)
+- [How to get the MAC Address on your media player](8099928867475-how-to-get-the-mac-address-on-your-media-player.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016376793-What-happen-if-internet-connection-is-lost

@@ -18,8 +18,8 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/11784310183571-How-
 
 - An OptiSigns account - [**Standard Plan** or higher](https://www.optisigns.com/pricing)
 - A [Waitwhile](https://waitwhile.com/) account with a waitlist
-- An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
-- A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
+- An [OptiSigns-enabled device](360021855653-what-hardware-and-devices-are-supported.md)
+- A screen, set up and paired with OptiSigns ([see our Getting Started guide](18823504383891-optisigns-getting-started-guide.md))
 
 ---
 
@@ -83,7 +83,7 @@ To change it later, click the app in **Files/Assets**.
 
 ## Deploying a Waitwhile App
 
-To show your waitlist on a screen, go to **Screens**, click **Edit** next to the screen you want to use, set **Content Type** to **Asset**, and pick your Waitwhile app. For the full steps, see [Assign Content to Your Screens](https://support.optisigns.com/hc/en-us/articles/360016375153).
+To show your waitlist on a screen, go to **Screens**, click **Edit** next to the screen you want to use, set **Content Type** to **Asset**, and pick your Waitwhile app. For the full steps, see [Assign Content to Your Screens](360016375153-assign-content-to-your-screens.md).
 
 You can also add your Waitwhile app to a Playlist or Schedule, or show it in one zone of a [Split Screen](360026559573-how-to-create-and-use-the-split-screen-app.md).
 
@@ -119,10 +119,10 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 
 ## Related Articles
 
-- [Assign content to your screens](https://support.optisigns.com/hc/en-us/articles/360016375153?ref=related)
-- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473?ref=related)
+- [Assign content to your screens](360016375153-assign-content-to-your-screens.md)
+- [How to Use the Website App and Display URLs on OptiSigns](360016382473-how-to-use-the-website-app-and-display-urls-on-optisigns.md)
 - [How to use Scrolling Website App](360056356414-how-to-use-scrolling-website-app.md)
-- [How to use Kiosk Lite (formerly known as Interactive Kiosk app)](https://support.optisigns.com/hc/en-us/articles/360053993934?ref=related)
+- [How to use Kiosk Lite (formerly known as Interactive Kiosk app)](360053993934-how-to-use-kiosk-lite-formerly-known-as-interactive-kiosk-app.md)
 - [How to Create and Use the Split Screen App](360026559573-how-to-create-and-use-the-split-screen-app.md)
 
 ---

@@ -43,7 +43,7 @@ For better compatibility and reliability, we recommend a dedicated player like o
 
 **There are 2 ways to install OptiSigns Player on Roku:**
 
-- [Normal channel/app](https://support.optisigns.com/hc/en-us/articles/360039566974-How-to-install-OptiSigns-Player-on-Roku-TVs) can play images, videos but cannot autostart
+- [Normal channel/app](360039566974-install-optisigns-as-channel-or-app-on-roku.md) can play images, videos but cannot autostart
 - [Screensaver](1500002383502-how-to-install-optisigns-as-screensaver-on-roku.md) can only play images
 
 ### **Troubleshooting guide:**
@@ -51,7 +51,7 @@ For better compatibility and reliability, we recommend a dedicated player like o
 **Content not playing:**
 
 - Make sure there are some content assign to the screen, try to assign a simple image and see
-- Video not playing: Screensaver can only play images, if you want to play video please be sure to install [OptiSigns as channel app.](https://support.optisigns.com/hc/en-us/articles/360039566974-How-to-install-OptiSigns-Player-on-Roku-TVs)
+- Video not playing: Screensaver can only play images, if you want to play video please be sure to install [OptiSigns as channel app.](360039566974-install-optisigns-as-channel-or-app-on-roku.md)
 - Roku has very limited local storage, make sure your playlist is less than 10 items, or less than 100MB total.
 
 **Check power cables & connections:**

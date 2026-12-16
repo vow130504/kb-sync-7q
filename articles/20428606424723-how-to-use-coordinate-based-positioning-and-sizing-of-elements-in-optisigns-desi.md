@@ -42,10 +42,10 @@ Under the **Advanced** section, you will see the following options:
 
 ## Related Articles
 
-- [Getting Started with Designer](https://support.optisigns.com/hc/en-us/articles/42087942047379?ref=related)
-- [How to Use OptiSigns' Template & Designer to Make Your Digital Signs in Minutes](https://support.optisigns.com/hc/en-us/articles/4404151402899?ref=related)
-- [Widgets in Designer](https://support.optisigns.com/hc/en-us/articles/42436941395475?ref=related)
-- [The New Designer: Complete Feature Guide](https://support.optisigns.com/hc/en-us/articles/57645638683411?ref=related)
+- [Getting Started with Designer](42087942047379-getting-started-with-designer.md)
+- [How to Use OptiSigns' Template & Designer to Make Your Digital Signs in Minutes](4404151402899-how-to-use-optisigns-template-designer-to-make-your-digital-signs-in-minutes.md)
+- [Widgets in Designer](42436941395475-widgets-in-designer.md)
+- [The New Designer: Complete Feature Guide](57645638683411-the-new-designer-complete-feature-guide.md)
 
 ## **That's all!**
 

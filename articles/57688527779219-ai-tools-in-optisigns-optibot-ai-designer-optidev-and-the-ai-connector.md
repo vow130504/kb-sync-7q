@@ -70,7 +70,7 @@ AI Designer creates your designs in under 30 seconds. Pick the one you like to o
 
 You can also ask OptiBot to make a design. It creates three versions and gives you an **Open in Designer** button.
 
-The Designer's **Background Remover** also uses AI. It removes an image's background right in your web browser, so the image never leaves your computer. To learn more, see [Explore Designer 2.0 New Features](https://support.optisigns.com/hc/en-us/articles/41432385864595).
+The Designer's **Background Remover** also uses AI. It removes an image's background right in your web browser, so the image never leaves your computer. To learn more, see [Explore Designer 2.0 New Features](41432385864595-designer-2-0-new-features.md).
 
 |  |
 | --- |
@@ -144,8 +144,8 @@ No. In **AI Analytics**, the **AI Add-on** and the **AI Camera** app, "AI" stand
 
 - [Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector](56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md)
 - [OptiDev Add-on - Free Trial and Pricing](54095075680275-optidev-add-on-free-trial-and-pricing.md)
-- [The New Designer: Complete Feature Guide](https://support.optisigns.com/hc/en-us/articles/57645638683411?ref=related)
-- [Inbound Webhook DataSources in Designer](https://support.optisigns.com/hc/en-us/articles/55719322614803?ref=related)
+- [The New Designer: Complete Feature Guide](57645638683411-the-new-designer-complete-feature-guide.md)
+- [Inbound Webhook DataSources in Designer](55719322614803-inbound-webhook-datasources-in-designer.md)
 
 ### That’s all!
 

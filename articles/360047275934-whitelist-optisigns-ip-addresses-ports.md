@@ -318,9 +318,9 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 
 ## Related Articles
 
-- [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813)
-- [How to Upload & Manage Your Files/ Assets](https://support.optisigns.com/hc/en-us/articles/360016247974)
-- [Using an Enterprise Network (802.1x) with OptiSigns](https://support.optisigns.com/hc/en-us/articles/44890229616403)
+- [Set Up, Add, or Unpair a Screen](360016374813-set-up-add-or-unpair-a-screen.md)
+- [How to Upload & Manage Your Files/ Assets](360016247974-how-to-upload-manage-your-files-assets.md)
+- [Using an Enterprise Network (802.1x) with OptiSigns](44890229616403-using-an-enterprise-network-802-1x-with-optisigns.md)
 - [What happen if internet connection is lost?](360016376793-what-happen-if-internet-connection-is-lost.md)
 
 ---

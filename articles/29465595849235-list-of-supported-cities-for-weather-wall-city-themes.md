@@ -63,10 +63,10 @@ Below is a full list of cities we’re currently supporting:
 
 ## Related Articles
 
-- [How to Use Weather Apps in OptiSigns](https://support.optisigns.com/hc/en-us/articles/360017964153?ref=related)
-- [How to Use Weather Apps Based on Device Location](https://support.optisigns.com/hc/en-us/articles/4408052029587?ref=related)
-- [How to Use the Weather Alert App](https://support.optisigns.com/hc/en-us/articles/6757989639827?ref=related)
-- [How to Use the Weather Radar App](https://support.optisigns.com/hc/en-us/articles/55906396437523?ref=related)
+- [How to Use Weather Apps in OptiSigns](360017964153-how-to-use-weather-apps-in-optisigns.md)
+- [How to Use Weather Apps Based on Device Location](4408052029587-how-to-use-weather-apps-based-on-device-location.md)
+- [How to Use the Weather Alert App](6757989639827-how-to-use-the-weather-alert-app.md)
+- [How to Use the Weather Radar App](55906396437523-how-to-use-the-weather-radar-app.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/29465595849235-List-of-Supported-Cities-for-Weather-Wall-City-Themes

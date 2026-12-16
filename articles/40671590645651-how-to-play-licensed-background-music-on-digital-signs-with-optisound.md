@@ -179,11 +179,11 @@ Double-check your device’s audio output settings to make sure it matches your 
 
 ## Related Articles
 
-- [Push Contents to your Screens](https://support.optisigns.com/hc/en-us/articles/18988049363859?ref=related)
-- [How to Manage and Edit Your Playlist Settings](https://support.optisigns.com/hc/en-us/articles/28295074995859?ref=related)
-- [How to Use Overlay layers with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360050602413?ref=related)
-- [Making a Video Wall with OptiSigns (Video Wall App)](https://support.optisigns.com/hc/en-us/articles/33382537925267?ref=related)
-- [How to Use the OptiSigns Mobile Admin App](https://support.optisigns.com/hc/en-us/articles/30003143806099?ref=related)
+- [Push Contents to your Screens](18988049363859-push-contents-to-your-screens.md)
+- [How to Manage and Edit Your Playlist Settings](28295074995859-how-to-manage-and-edit-your-playlist-settings.md)
+- [How to Use Overlay layers with OptiSigns](360050602413-how-to-use-overlay-layers-with-optisigns.md)
+- [Making a Video Wall with OptiSigns (Video Wall App)](33382537925267-making-a-video-wall-with-optisigns-video-wall-app.md)
+- [How to Use the OptiSigns Mobile Admin App](30003143806099-how-to-use-the-optisigns-mobile-admin-app.md)
 
 ### That’s all!
 

@@ -22,8 +22,8 @@ When your alert system sends a message to the app's webhook, the alert takes ove
 
 - An OptiSigns account on the [Pro Plus Plan or higher](https://www.optisigns.com/pricing)
 - An emergency alert system or feed that sends CAP/IPAWS messages
-- An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported)
-- A screen, [set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide)
+- An [OptiSigns-enabled device](360021855653-what-hardware-and-devices-are-supported.md)
+- A screen, [set up and paired with OptiSigns](18823504383891-optisigns-getting-started-guide.md)
 
 ---
 
@@ -306,10 +306,10 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 
 ## Related Articles
 
-- [How to Use the Emergency Feed App](https://support.optisigns.com/hc/en-us/articles/4409673381011?ref=related)
-- [How to Use the Emergency Message/Alert App](https://support.optisigns.com/hc/en-us/articles/360052513253?ref=related)
-- [How to Use the Flash Message App](https://support.optisigns.com/hc/en-us/articles/360052827713?ref=related)
-- [How to Use the Weather Alert App](https://support.optisigns.com/hc/en-us/articles/6757989639827?ref=related)
+- [How to Use the Emergency Feed App](4409673381011-how-to-use-the-emergency-feed-app.md)
+- [How to Use the Emergency Message/Alert App](360052513253-how-to-use-the-emergency-message-alert-app.md)
+- [How to Use the Flash Message App](360052827713-how-to-use-the-flash-message-app.md)
+- [How to Use the Weather Alert App](6757989639827-how-to-use-the-weather-alert-app.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/6604468198291-How-to-Use-the-CAP-Alert-App

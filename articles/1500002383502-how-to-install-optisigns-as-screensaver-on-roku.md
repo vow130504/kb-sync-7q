@@ -68,9 +68,9 @@ If you have any additional questions, concerns or any feedback about OptiSigns, 
 
 ## Related Articles
 
-- [Install OptiSigns as Channel or App on Roku](https://support.optisigns.com/hc/en-us/articles/360039566974?ref=related)
+- [Install OptiSigns as Channel or App on Roku](360039566974-install-optisigns-as-channel-or-app-on-roku.md)
 - [Roku Release Notes & Limitation](360042143333-roku-release-notes-limitation.md)
-- [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813?ref=related)
+- [Set Up, Add, or Unpair a Screen](360016374813-set-up-add-or-unpair-a-screen.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500002383502-How-to-install-OptiSigns-as-Screensaver-on-Roku

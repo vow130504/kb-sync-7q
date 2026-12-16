@@ -19,8 +19,8 @@ The CountDown app shows a timer that counts down to a date and time you pick, th
 ## What You'll Need
 
 - An OptiSigns account - [**Standard Plan** or higher](https://www.optisigns.com/pricing)
-- An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
-- A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
+- An [OptiSigns-enabled device](360021855653-what-hardware-and-devices-are-supported.md)
+- A screen, set up and paired with OptiSigns ([see our Getting Started guide](18823504383891-optisigns-getting-started-guide.md))
 
 ---
 
@@ -162,9 +162,9 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 ## Related Articles
 
 - [How to Use the CountUp App](360041222994-how-to-use-the-countup-app.md)
-- [How to Use the Simple Clock App](https://support.optisigns.com/hc/en-us/articles/360042950593?ref=related)
-- [How to create and use Virtual Screen App](https://support.optisigns.com/hc/en-us/articles/360055900513?ref=related)
-- [Widgets in Designer](https://support.optisigns.com/hc/en-us/articles/42436941395475?ref=related)
+- [How to Use the Simple Clock App](360042950593-how-to-use-the-simple-clock-app.md)
+- [How to create and use Virtual Screen App](360055900513-how-to-create-and-use-virtual-screen-app.md)
+- [Widgets in Designer](42436941395475-widgets-in-designer.md)
 - [How to Create and Use the Split Screen App](360026559573-how-to-create-and-use-the-split-screen-app.md)
 
 ---

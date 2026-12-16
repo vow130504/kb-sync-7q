@@ -17,12 +17,12 @@ Using the Brand Kit function, you can:
 - Limit fonts and color codes to adhere to internal guidelines
 - Prevent unauthorized users from modifying designs.
 
-For an intro to using Designer, see our article on [**Getting Started with Designer**](https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer).
+For an intro to using Designer, see our article on [**Getting Started with Designer**](42087942047379-getting-started-with-designer.md).
 
 ## What You’ll Need
 
 - An OptiSigns [**Pro Plus plan**](https://www.optisigns.com/pricing)or higher
-- **Owner** or **Administrator** permissions. See [**Managing User Roles**](https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles) for more information.
+- **Owner** or **Administrator** permissions. See [**Managing User Roles**](360046356113-advanced-security-managing-user-roles.md) for more information.
 - Branded assets (fonts, colors, etc.), if needed
 
 ---
@@ -116,11 +116,11 @@ The checkmark denotes the default color. This can be altered by hovering over ot
 
 ## Related Articles
 
-- [How to Use OptiSigns' Template & Designer to Make Your Digital Signs in Minutes](https://support.optisigns.com/hc/en-us/articles/4404151402899?ref=related)
-- [Custom Branding Settings and Branded Portals](https://support.optisigns.com/hc/en-us/articles/1500000485202?ref=related)
-- [Getting Started with Designer](https://support.optisigns.com/hc/en-us/articles/42087942047379?ref=related)
-- [Shapes and Elements](https://support.optisigns.com/hc/en-us/articles/42307234534547?ref=related)
-- [User Management Example - Chain Restaurant or Retail Store with Multiple Locations](https://support.optisigns.com/hc/en-us/articles/43657735780627?ref=related)
+- [How to Use OptiSigns' Template & Designer to Make Your Digital Signs in Minutes](4404151402899-how-to-use-optisigns-template-designer-to-make-your-digital-signs-in-minutes.md)
+- [Custom Branding Settings and Branded Portals](1500000485202-custom-branding-settings-and-branded-portals.md)
+- [Getting Started with Designer](42087942047379-getting-started-with-designer.md)
+- [Shapes and Elements](42307234534547-shapes-and-elements.md)
+- [User Management Example - Chain Restaurant or Retail Store with Multiple Locations](43657735780627-user-management-example-chain-restaurant-or-retail-store-with-multiple-locations.md)
 
 ### That’s all!
 

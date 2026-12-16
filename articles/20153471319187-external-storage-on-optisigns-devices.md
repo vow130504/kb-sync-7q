@@ -26,10 +26,10 @@ If you have any additional questions, concerns, or any feedback about OptiSigns,
 
 ## Related Articles
 
-- [How to Upload & Manage Your Files/ Assets](https://support.optisigns.com/hc/en-us/articles/360016247974?ref=related)
-- [Pre-configure Wi-Fi with OptiSigns devices](https://support.optisigns.com/hc/en-us/articles/360055549854?ref=related)
-- [What hardware and devices are supported?](https://support.optisigns.com/hc/en-us/articles/360021855653?ref=related)
-- [Remotely Control and Command OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/360055486554?ref=related)
+- [How to Upload & Manage Your Files/ Assets](360016247974-how-to-upload-manage-your-files-assets.md)
+- [Pre-configure Wi-Fi with OptiSigns devices](360055549854-pre-configure-wi-fi-with-optisigns-devices.md)
+- [What hardware and devices are supported?](360021855653-what-hardware-and-devices-are-supported.md)
+- [Remotely Control and Command OptiSigns Devices](360055486554-remotely-control-and-command-optisigns-devices.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/20153471319187-External-Storage-on-OptiSigns-Devices

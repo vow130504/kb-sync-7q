@@ -135,11 +135,11 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 
 ## Related Articles
 
-- [How to Upload & Manage Your Files/ Assets](https://support.optisigns.com/hc/en-us/articles/360016247974?ref=related)
-- [How Can I Remove/Delete Uploaded Files or Assets?](https://support.optisigns.com/hc/en-us/articles/360025661053?ref=related)
-- [Multi-select assets in Files/Assets view](https://support.optisigns.com/hc/en-us/articles/1500006056101?ref=related)
+- [How to Upload & Manage Your Files/ Assets](360016247974-how-to-upload-manage-your-files-assets.md)
+- [How Can I Remove/Delete Uploaded Files or Assets?](360025661053-how-can-i-remove-delete-uploaded-files-or-assets.md)
+- [Multi-select assets in Files/Assets view](1500006056101-multi-select-assets-in-files-assets-view.md)
 - [How to Create & Use Playlists](28295104605843-how-to-create-use-playlists.md)
-- [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853?ref=related)
+- [Creating and Using Schedules with OptiSigns](360016981853-creating-and-using-schedules-with-optisigns.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content

@@ -150,10 +150,10 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 
 ## Related Articles
 
-- [How to use the Video Stream app](https://support.optisigns.com/hc/en-us/articles/8369526604435?ref=related)
-- [How to use HDMI & other video input sources in with OptiSigns](https://support.optisigns.com/hc/en-us/articles/1500002042241?ref=related)
-- [How to put Live TV on your screens with OptiSigns](https://support.optisigns.com/hc/en-us/articles/10159088954387?ref=related)
-- [Video Codec or Video Playback Issues and How to Re-encode Videos](https://support.optisigns.com/hc/en-us/articles/360038992973?ref=related)
+- [How to use the Video Stream app](8369526604435-how-to-use-the-video-stream-app.md)
+- [How to use HDMI & other video input sources in with OptiSigns](1500002042241-how-to-use-hdmi-other-video-input-sources-in-with-optisigns.md)
+- [How to put Live TV on your screens with OptiSigns](10159088954387-how-to-put-live-tv-on-your-screens-with-optisigns.md)
+- [Video Codec or Video Playback Issues and How to Re-encode Videos](360038992973-video-codec-or-video-playback-issues-and-how-to-re-encode-videos.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/8098889840531-How-to-Use-RTSP-Streams-on-OptiSigns-Devices

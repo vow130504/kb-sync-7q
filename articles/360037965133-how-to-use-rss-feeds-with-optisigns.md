@@ -12,7 +12,7 @@ Below are example screenshots of how it look on your screens, you can view a liv
 
 ![An RSS news wall on screen: headline, story text, thumbnail and a QR code](https://support.optisigns.com/hc/article_attachments/55289425657747)
 
- You can also use RSS feeds as Scrolling Strip like this. After creating the RSS feed app, you can read more info on [Scrolling Strip here](https://support.optisigns.com/hc/en-us/articles/360026559613).
+ You can also use RSS feeds as Scrolling Strip like this. After creating the RSS feed app, you can read more info on [Scrolling Strip here](360026559613-how-to-create-a-scrolling-strip-or-bar.md).
 ![An RSS scrolling strip of news headlines and a clock running below an Instagram post on a screen](https://support.optisigns.com/hc/article_attachments/360049129954)
 
 ## **Let's jump in and get started:**
@@ -68,11 +68,11 @@ After Saving, you can Preview the wall. It may take several seconds for the app 
 
 ## Related Articles
 
-- [How to use MRSS feeds with OptiSigns](https://support.optisigns.com/hc/en-us/articles/4409448788499?ref=related)
-- [How to Create a Scrolling Strip or Bar](https://support.optisigns.com/hc/en-us/articles/360026559613?ref=related)
-- [Feeds and How to Use Them](https://support.optisigns.com/hc/en-us/articles/24338756617747?ref=related)
-- [How to Create Custom News Feeds with OptiSync](https://support.optisigns.com/hc/en-us/articles/35337746613139?ref=related)
-- [How to Use the News App](https://support.optisigns.com/hc/en-us/articles/360022393473?ref=related)
+- [How to use MRSS feeds with OptiSigns](4409448788499-how-to-use-mrss-feeds-with-optisigns.md)
+- [How to Create a Scrolling Strip or Bar](360026559613-how-to-create-a-scrolling-strip-or-bar.md)
+- [Feeds and How to Use Them](24338756617747-feeds-and-how-to-use-them.md)
+- [How to Create Custom News Feeds with OptiSync](35337746613139-how-to-create-custom-news-feeds-with-optisync.md)
+- [How to Use the News App](360022393473-how-to-use-the-news-app.md)
 
 ---
 

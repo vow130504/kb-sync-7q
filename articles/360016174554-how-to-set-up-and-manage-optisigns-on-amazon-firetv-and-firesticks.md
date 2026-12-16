@@ -17,7 +17,7 @@ This article also covers the Fire TV settings that keep OptiSigns running smooth
 |  |
 | --- |
 | **IMPORTANT** |
-| As of February 2024, because of changes Amazon made to its operating system, Fire OS is no longer recommended for digital signage. The OptiSigns portal shows the same notice on Fire TV screens. For details, see the [Amazon TV / FireStick Troubleshooting Guide](27463953562899-amazon-tv-firestick-troubleshooting-guide.md). For a new screen, consider the [OptiSigns Android Stick Player](https://links.optisigns.com/szzk) or an [Amazon Signage Stick](https://support.optisigns.com/hc/en-us/articles/34087061669523). |
+| As of February 2024, because of changes Amazon made to its operating system, Fire OS is no longer recommended for digital signage. The OptiSigns portal shows the same notice on Fire TV screens. For details, see the [Amazon TV / FireStick Troubleshooting Guide](27463953562899-amazon-tv-firestick-troubleshooting-guide.md). For a new screen, consider the [OptiSigns Android Stick Player](https://links.optisigns.com/szzk) or an [Amazon Signage Stick](34087061669523-amazon-signage-devices-signage-sticks-and-signage-displays.md). |
 
 ---
 
@@ -26,7 +26,7 @@ This article also covers the Fire TV settings that keep OptiSigns running smooth
 OptiSigns runs on Fire TV devices with either of Amazon's two operating systems. What differs is whether OptiSigns can start by itself when the device powers on.
 
 - **Fire OS** - The OptiSigns app installs and runs on Fire TV Sticks and TVs with Fire TV built in. On older devices, OptiSigns can start automatically when the device powers on.
-- **Fire OS 8** - Since October 2024, [Amazon no longer lets apps start automatically](https://www.aftvnews.com/amazon-blocks-long-running-fire-tv-capability-breaking-popular-apps-with-no-warning-and-giving-developers-the-runaround/) on Fire OS 8 devices, such as the current Fire TV Stick 4K, the Fire TV Stick 4K Max and many TVs with Fire TV built in. After a restart, open OptiSigns by hand. If you are comfortable with ADB commands, see [How to Enable Auto-Start on FireOS 8 Devices](https://support.optisigns.com/hc/en-us/articles/23274673797139).
+- **Fire OS 8** - Since October 2024, [Amazon no longer lets apps start automatically](https://www.aftvnews.com/amazon-blocks-long-running-fire-tv-capability-breaking-popular-apps-with-no-warning-and-giving-developers-the-runaround/) on Fire OS 8 devices, such as the current Fire TV Stick 4K, the Fire TV Stick 4K Max and many TVs with Fire TV built in. After a restart, open OptiSigns by hand. If you are comfortable with ADB commands, see [How to Enable Auto-Start on FireOS 8 Devices](23274673797139-how-to-enable-auto-start-on-fireos-8-devices-like-amazon-fire-tv-stick-4k-gen-2.md).
 - **Vega OS** - Newer devices such as the Fire TV Stick 4K Select run Vega OS. OptiSigns works on them, but open it by hand each time the device starts. Keep each Playlist under 2 GB, because larger Playlists may cause performance issues on these devices.
 
 ---
@@ -101,9 +101,9 @@ The TV now shows **Paired**, and you're ready to assign content.
 
 To get content onto your new screen, see:
 
-- [How to Upload & Manage Your Files/ Assets](https://support.optisigns.com/hc/en-us/articles/360016247974)
+- [How to Upload & Manage Your Files/ Assets](360016247974-how-to-upload-manage-your-files-assets.md)
 - [How to Create & Use Playlists](28295104605843-how-to-create-use-playlists.md)
-- [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853)
+- [Creating and Using Schedules with OptiSigns](360016981853-creating-and-using-schedules-with-optisigns.md)
 
 ---
 
@@ -318,7 +318,7 @@ The Free Plan doesn't support Fire TV devices. Upgrade to a paid plan or start a
 
 #### OptiSigns Doesn't Start After the Fire TV Restarts
 
-On Fire OS 8 and Vega OS devices, apps can't start by themselves. Open OptiSigns from your apps list. On Fire OS 8, see [How to Enable Auto-Start on FireOS 8 Devices](https://support.optisigns.com/hc/en-us/articles/23274673797139).
+On Fire OS 8 and Vega OS devices, apps can't start by themselves. Open OptiSigns from your apps list. On Fire OS 8, see [How to Enable Auto-Start on FireOS 8 Devices](23274673797139-how-to-enable-auto-start-on-fireos-8-devices-like-amazon-fire-tv-stick-4k-gen-2.md).
 
 #### "Are You Still Watching?" Appears, or OptiSigns Stops After 4 Hours
 
@@ -351,10 +351,10 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 ## Related Articles
 
 - [Amazon TV / FireStick Troubleshooting Guide](27463953562899-amazon-tv-firestick-troubleshooting-guide.md)
-- [How to enable auto-start on FireOS 8 devices like Amazon Fire TV Stick 4K Gen 2 (2023 model)](https://support.optisigns.com/hc/en-us/articles/23274673797139?ref=related)
-- [Amazon Signage Devices: Signage Sticks and Signage Displays](https://support.optisigns.com/hc/en-us/articles/34087061669523?ref=related)
-- [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813?ref=related)
-- [What hardware and devices are supported?](https://support.optisigns.com/hc/en-us/articles/360021855653?ref=related)
+- [How to enable auto-start on FireOS 8 devices like Amazon Fire TV Stick 4K Gen 2 (2023 model)](23274673797139-how-to-enable-auto-start-on-fireos-8-devices-like-amazon-fire-tv-stick-4k-gen-2.md)
+- [Amazon Signage Devices: Signage Sticks and Signage Displays](34087061669523-amazon-signage-devices-signage-sticks-and-signage-displays.md)
+- [Set Up, Add, or Unpair a Screen](360016374813-set-up-add-or-unpair-a-screen.md)
+- [What hardware and devices are supported?](360021855653-what-hardware-and-devices-are-supported.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks

@@ -22,8 +22,8 @@ The app only reads your calendar. It never books rooms or changes anything in 25
 
 - An OptiSigns account on the [**Pro Plus Plan** or higher](https://www.optisigns.com/pricing)
 - The link to a **published** 25Live Publisher calendar. Your 25Live administrator can give you this link. You don't need a 25Live username, password or API key.
-- An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
-- A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
+- An [OptiSigns-enabled device](360021855653-what-hardware-and-devices-are-supported.md)
+- A screen, set up and paired with OptiSigns ([see our Getting Started guide](18823504383891-optisigns-getting-started-guide.md))
 
 ### Plan and App Limits
 
@@ -240,11 +240,11 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 
 ## Related Articles
 
-- [How to Use the Calendar Mix app](https://support.optisigns.com/hc/en-us/articles/4408052949139?ref=related)
-- [How to Use the Simple Calendar App](https://support.optisigns.com/hc/en-us/articles/360041481553?ref=related)
+- [How to Use the Calendar Mix app](4408052949139-how-to-use-the-calendar-mix-app.md)
+- [How to Use the Simple Calendar App](360041481553-how-to-use-the-simple-calendar-app.md)
 - [How to Create & Use Playlists](28295104605843-how-to-create-use-playlists.md)
 - [How to Create and Use the Split Screen App](360026559573-how-to-create-and-use-the-split-screen-app.md)
-- [OptiSigns - Getting Started Guide](https://support.optisigns.com/hc/en-us/articles/18823504383891?ref=related)
+- [OptiSigns - Getting Started Guide](18823504383891-optisigns-getting-started-guide.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App

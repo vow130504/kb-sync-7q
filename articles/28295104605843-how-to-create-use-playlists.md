@@ -71,7 +71,7 @@ To create something new without leaving the page, click **New** at the top of th
 | **NOTE** |
 | On a custom-branded portal where Templates & Designer is turned off, the **New** menu doesn't show **Templates**. |
 
-To play one playlist inside another, click **Add Playlist** and choose the playlist to add. Adding playlists inside a playlist is available on paid plans. To learn more, see [How to Create and Use Nested Playlists](https://support.optisigns.com/hc/en-us/articles/360043621953-How-to-create-and-use-Nested-Playlists).
+To play one playlist inside another, click **Add Playlist** and choose the playlist to add. Adding playlists inside a playlist is available on paid plans. To learn more, see [How to Create and Use Nested Playlists](360043621953-how-to-create-and-use-nested-playlists.md).
 
 |  |
 | --- |
@@ -122,7 +122,7 @@ Click **Save** to apply your changes.
 
 ### Playlist Options
 
-To change how the whole playlist plays, click the **More actions** menu at the top of the playlist and choose **Playlist Options**. You can set how images, videos and documents are scaled on screen, turn on **Shuffle**, pick the **Default Transition** and its speed, and add **Background Music**. To learn more, see [How to Manage and Edit Your Playlist Settings](https://support.optisigns.com/hc/en-us/articles/28295074995859-How-to-Manage-and-Edit-Your-Playlist-Settings).
+To change how the whole playlist plays, click the **More actions** menu at the top of the playlist and choose **Playlist Options**. You can set how images, videos and documents are scaled on screen, turn on **Shuffle**, pick the **Default Transition** and its speed, and add **Background Music**. To learn more, see [How to Manage and Edit Your Playlist Settings](28295074995859-how-to-manage-and-edit-your-playlist-settings.md).
 
 ![Playlist Options dialog with scale, shuffle and transition settings](https://support.optisigns.com/hc/article_attachments/57909444683667)
 
@@ -183,7 +183,7 @@ You can also set a playlist from the screen itself. Go to **Screens**, click **E
 
 ![Edit Screen dialog Content Type list: Asset, Playlist, Schedule, Stop Playing](https://support.optisigns.com/hc/article_attachments/57909467695379)
 
-To learn more, see [Push Contents to Your Screens](https://support.optisigns.com/hc/en-us/articles/18988049363859-Push-Contents-to-your-Screens).
+To learn more, see [Push Contents to Your Screens](18988049363859-push-contents-to-your-screens.md).
 
 ---
 
@@ -242,11 +242,11 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 
 ## Related Articles
 
-- [How to Manage and Edit Your Playlist Settings](https://support.optisigns.com/hc/en-us/articles/28295074995859)
-- [How to Create and Use Nested Playlists](https://support.optisigns.com/hc/en-us/articles/360043621953)
-- [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853)
-- [Push Contents to your Screens](https://support.optisigns.com/hc/en-us/articles/18988049363859)
-- [Feeds and How to Use Them](https://support.optisigns.com/hc/en-us/articles/24338756617747)
+- [How to Manage and Edit Your Playlist Settings](28295074995859-how-to-manage-and-edit-your-playlist-settings.md)
+- [How to Create and Use Nested Playlists](360043621953-how-to-create-and-use-nested-playlists.md)
+- [Creating and Using Schedules with OptiSigns](360016981853-creating-and-using-schedules-with-optisigns.md)
+- [Push Contents to your Screens](18988049363859-push-contents-to-your-screens.md)
+- [Feeds and How to Use Them](24338756617747-feeds-and-how-to-use-them.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists

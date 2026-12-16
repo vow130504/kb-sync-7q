@@ -107,7 +107,7 @@ When you select a zone, a toolbar appears above it. Zones can overlap, and these
 
 ### Add a Scrolling Strip
 
-A long, thin zone along the top or bottom of the screen makes a great scrolling strip. Apps like Weather, News, social media walls and Stock switch to a scrolling strip format when you put them in a strip-shaped zone. To learn more, see [How to Create a Scrolling Strip or Bar](https://support.optisigns.com/hc/en-us/articles/360026559613).
+A long, thin zone along the top or bottom of the screen makes a great scrolling strip. Apps like Weather, News, social media walls and Stock switch to a scrolling strip format when you put them in a strip-shaped zone. To learn more, see [How to Create a Scrolling Strip or Bar](360026559613-how-to-create-a-scrolling-strip-or-bar.md).
 
 ![A weather scrolling strip moving across the bottom of a screen](https://support.optisigns.com/hc/article_attachments/30984907828115)
 
@@ -164,7 +164,7 @@ Here's how each scale option looks:
 
 ![The same image four ways on a TV: None, Stretch, Fit and Zoom](https://support.optisigns.com/hc/article_attachments/37700048889875)
 
-These options apply to apps too, not just images and videos. To learn more, see [How to Manage and Edit Your Playlist Settings](https://support.optisigns.com/hc/en-us/articles/28295074995859).
+These options apply to apps too, not just images and videos. To learn more, see [How to Manage and Edit Your Playlist Settings](28295074995859-how-to-manage-and-edit-your-playlist-settings.md).
 
 #### My Documents (PowerPoint, PDF) Go Through Pages Too Fast. How Can I Fix This?
 
@@ -196,11 +196,11 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 
 ## Related Articles
 
-- [How to Create a Scrolling Strip or Bar](https://support.optisigns.com/hc/en-us/articles/360026559613?ref=related)
+- [How to Create a Scrolling Strip or Bar](360026559613-how-to-create-a-scrolling-strip-or-bar.md)
 - [How to Create & Use Playlists](28295104605843-how-to-create-use-playlists.md)
-- [Advanced Playlist Item Playback Control & Campaign Management](https://support.optisigns.com/hc/en-us/articles/22474034993043?ref=related)
-- [Making a Video Wall with OptiSigns (Video Wall App)](https://support.optisigns.com/hc/en-us/articles/33382537925267?ref=related)
-- [How to create and use Virtual Screen App](https://support.optisigns.com/hc/en-us/articles/360055900513?ref=related)
+- [Advanced Playlist Item Playback Control & Campaign Management](22474034993043-advanced-playlist-item-playback-control-campaign-management.md)
+- [Making a Video Wall with OptiSigns (Video Wall App)](33382537925267-making-a-video-wall-with-optisigns-video-wall-app.md)
+- [How to create and use Virtual Screen App](360055900513-how-to-create-and-use-virtual-screen-app.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App

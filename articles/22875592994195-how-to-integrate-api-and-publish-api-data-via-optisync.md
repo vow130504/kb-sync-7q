@@ -168,7 +168,7 @@ The **Pre-request** tab is where you'll input code for pre-request processing.
 
 **Example:** For the systems that requires a dynamically generated authentication token like Toast, this can be used to call another API to retrieve the authentication token and set it to the context of the API.
 
-For more on this example, see this article on [how to connect your Toast API](https://support.optisigns.com/hc/en-us/articles/31113088917907-How-to-use-Toast-API-data-with-OptiSigns).
+For more on this example, see this article on [how to connect your Toast API](31113088917907-how-to-use-toast-api-data-with-optisigns.md).
 
 The **Post-request** tab is where you'll input code for post-request processing.
 
@@ -184,7 +184,7 @@ This will fix the returned data, allowing it to display properly:
 
 ![image](https://support.optisigns.com/hc/article_attachments/32427362133523)
 
-This can also be used to make data appear as "SOLD OUT," to strike through an item if it's unavailable, or to display warnings in an inventory management system. For more on this example, see our article on [Digital Menu Boards.](https://support.optisigns.com/hc/en-us/articles/31860170199955-Integrating-Point-of-Sale-POS-Systems-to-Build-Digital-Menu-Boards-with-OptiSync)
+This can also be used to make data appear as "SOLD OUT," to strike through an item if it's unavailable, or to display warnings in an inventory management system. For more on this example, see our article on [Digital Menu Boards.](31860170199955-integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync.md)
 
 ---
 
@@ -298,21 +298,21 @@ Repeat this step for all the elements that you want to map to the API data sourc
 
 If you'd like more detail on API integration use cases, we have several additional articles. Please see:
 
-- [Point-of-Sale Systems to build Digital Menu Boards](https://support.optisigns.com/hc/en-us/articles/31860170199955-Integrating-Point-of-Sale-POS-Systems-to-Build-Digital-Menu-Boards-with-OptiSync)
-- [Displaying Event Schedules](https://support.optisigns.com/hc/en-us/articles/33468569218067-How-to-Display-Dynamic-Event-Schedules-Using-OptiSync)
-- [Integrating Toast API Systems](https://support.optisigns.com/hc/en-us/articles/31113088917907-How-to-use-Toast-API-data-with-OptiSigns)
+- [Point-of-Sale Systems to build Digital Menu Boards](31860170199955-integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync.md)
+- [Displaying Event Schedules](33468569218067-how-to-display-dynamic-event-schedules-using-optisync.md)
+- [Integrating Toast API Systems](31113088917907-how-to-use-toast-api-data-with-optisigns.md)
 - Custom RSS Feeds
-- [Dynamic Data-Mapping](https://support.optisigns.com/hc/en-us/articles/29217646663187-How-to-Set-Up-Dynamic-Data-Mapping-with-OptiSync)
+- [Dynamic Data-Mapping](29217646663187-how-to-set-up-dynamic-data-mapping-with-optisync.md)
 
 ---
 
 ## Related Articles
 
-- [How to Set Up Dynamic Data Mapping with OptiSync](https://support.optisigns.com/hc/en-us/articles/29217646663187?ref=related)
-- [Handle OAuth Authentication using API Gateway Pre-request Configuration](https://support.optisigns.com/hc/en-us/articles/39080869746067?ref=related)
-- [How to Use Toast API Data with OptiSigns](https://support.optisigns.com/hc/en-us/articles/31113088917907?ref=related)
-- [Integrating Point-of-Sale (POS) Systems to Build Digital Menu Boards with OptiSync](https://support.optisigns.com/hc/en-us/articles/31860170199955?ref=related)
-- [Get Started with OptiSigns API](https://support.optisigns.com/hc/en-us/articles/4414563863827?ref=related)
+- [How to Set Up Dynamic Data Mapping with OptiSync](29217646663187-how-to-set-up-dynamic-data-mapping-with-optisync.md)
+- [Handle OAuth Authentication using API Gateway Pre-request Configuration](39080869746067-handle-oauth-authentication-using-api-gateway-pre-request-configuration.md)
+- [How to Use Toast API Data with OptiSigns](31113088917907-how-to-use-toast-api-data-with-optisigns.md)
+- [Integrating Point-of-Sale (POS) Systems to Build Digital Menu Boards with OptiSync](31860170199955-integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync.md)
+- [Get Started with OptiSigns API](4414563863827-get-started-with-optisigns-api.md)
 
 ---
 

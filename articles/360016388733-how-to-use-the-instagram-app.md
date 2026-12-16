@@ -29,8 +29,8 @@ Let's get started.
 
 - An OptiSigns account - any plan
 - An Instagram **Business** or **Creator** account
-- An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
-- A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
+- An [OptiSigns-enabled device](360021855653-what-hardware-and-devices-are-supported.md)
+- A screen, set up and paired with OptiSigns ([see our Getting Started guide](18823504383891-optisigns-getting-started-guide.md))
 
 ---
 
@@ -39,7 +39,7 @@ Let's get started.
 OptiSigns has two Instagram apps. Pick the one that matches what you want to show:
 
 - **Instagram** - Shows the posts from **your own** Instagram profile. You sign in with Instagram directly. This is the app covered in this article.
-- **Instagram Business** - Shows the posts from **any public profile** or a **hashtag**. You connect through Facebook, using an Instagram account linked to a Facebook Page. See [How to Use the Instagram Business App](https://support.optisigns.com/hc/en-us/articles/360051495193).
+- **Instagram Business** - Shows the posts from **any public profile** or a **hashtag**. You connect through Facebook, using an Instagram account linked to a Facebook Page. See [How to Use the Instagram Business App](360051495193-how-to-use-the-instagram-business-app.md).
 
 |  |
 | --- |
@@ -105,7 +105,7 @@ To choose which posts appear on your screens, turn off **Always show new posts**
 
 ![Advanced section with Always show new posts off and the moderation gear button highlighted](https://support.optisigns.com/hc/article_attachments/56500048000147)
 
-The **Moderation** window will open, listing your posts. Use the buttons on each post to hide it or remove it from your wall, and click **Refresh Data** to load your newest posts. Learn more about [moderating your social media feeds](https://support.optisigns.com/hc/en-us/articles/4403015887763).
+The **Moderation** window will open, listing your posts. Use the buttons on each post to hide it or remove it from your wall, and click **Refresh Data** to load your newest posts. Learn more about [moderating your social media feeds](4403015887763-how-to-moderate-your-social-media-feeds.md).
 
 ---
 
@@ -131,11 +131,11 @@ Your Instagram app can also be displayed in a Playlist or Schedule, or as one zo
 
 ## Related Articles
 
-- [How to Set up an Instagram Business/Creator account](https://support.optisigns.com/hc/en-us/articles/360051745633?ref=related)
-- [How to Use the Instagram Business App](https://support.optisigns.com/hc/en-us/articles/360051495193?ref=related)
-- [How to Use the Facebook Page App](https://support.optisigns.com/hc/en-us/articles/360023848334?ref=related)
-- [How to Moderate Your Social Media Feeds](https://support.optisigns.com/hc/en-us/articles/4403015887763?ref=related)
-- [How to Use the LinkedIn App](https://support.optisigns.com/hc/en-us/articles/4406180781203?ref=related)
+- [How to Set up an Instagram Business/Creator account](360051745633-how-to-set-up-an-instagram-business-creator-account.md)
+- [How to Use the Instagram Business App](360051495193-how-to-use-the-instagram-business-app.md)
+- [How to Use the Facebook Page App](360023848334-how-to-use-the-facebook-page-app.md)
+- [How to Moderate Your Social Media Feeds](4403015887763-how-to-moderate-your-social-media-feeds.md)
+- [How to Use the LinkedIn App](4406180781203-how-to-use-the-linkedin-app.md)
 
 ### That’s all!
 

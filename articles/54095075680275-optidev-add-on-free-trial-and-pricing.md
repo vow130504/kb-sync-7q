@@ -24,8 +24,8 @@ To get started with an OptiDev add-on, you'll need:
 
 - **An OptiSigns account** - [Standard Plan or higher](https://www.optisigns.com/pricing).
 - **Billing access** - Owner, Admin or Super Admin permissions.
-- **A player** - An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported).
-- **A screen** - [Set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide).
+- **A player** - An [OptiSigns-enabled device](360021855653-what-hardware-and-devices-are-supported.md).
+- **A screen** - [Set up and paired with OptiSigns](18823504383891-optisigns-getting-started-guide.md).
 
 Once the add-on is active, OptiDev is available from the **OptiDev** tab in your account. There's nothing to install and nothing to configure.
 
@@ -176,7 +176,7 @@ Change your add-on license count with **Update Licenses** on the **OptiDev** car
 
 You can't reduce your license count below 3, or below the number of screens currently using OptiDev. Remove OptiDev from individual screens first, then lower the count. To go below 3, cancel OptiDev.
 
-If you have another billing change scheduled, adding licenses asks you to cancel it first: click **Cancel it and continue**, or **Keep scheduled change**. See [Billing: Changing Plans or Screen Counts](https://support.optisigns.com/hc/en-us/articles/1500000493782).
+If you have another billing change scheduled, adding licenses asks you to cancel it first: click **Cancel it and continue**, or **Keep scheduled change**. See [Billing: Changing Plans or Screen Counts](1500000493782-billing-changing-plans-or-screen-counts.md).
 
 ---
 
@@ -208,8 +208,8 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 
 - [AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector](57688527779219-ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md)
 - [Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector](56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md)
-- [Host your HTML/JS or Create your own Web App with Hosted Website](https://support.optisigns.com/hc/en-us/articles/7592123111699?ref=related)
-- [Build Integrations Using the OptiSigns Enterprise App](https://support.optisigns.com/hc/en-us/articles/13320135306515?ref=related)
+- [Host your HTML/JS or Create your own Web App with Hosted Website](7592123111699-host-your-html-js-or-create-your-own-web-app-with-hosted-website.md)
+- [Build Integrations Using the OptiSigns Enterprise App](13320135306515-build-integrations-using-the-optisigns-enterprise-app.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing

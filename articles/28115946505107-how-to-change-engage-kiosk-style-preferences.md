@@ -32,11 +32,11 @@ Click **Save Changes**.
 
 ## Related Articles
 
-- [Engage Plan - FAQs](https://support.optisigns.com/hc/en-us/articles/23565267463315?ref=related)
-- [How to Design Kiosk Apps Using Kiosk Designer Pro](https://support.optisigns.com/hc/en-us/articles/15313086319763?ref=related)
-- [Getting Started with Touch Screen Kiosks](https://support.optisigns.com/hc/en-us/articles/31449657955347?ref=related)
-- [Kiosk Setup Hub](https://support.optisigns.com/hc/en-us/articles/44650391786131?ref=related)
-- [How to use Kiosk Lite (formerly known as Interactive Kiosk app)](https://support.optisigns.com/hc/en-us/articles/360053993934?ref=related)
+- [Engage Plan - FAQs](23565267463315-engage-plan-faqs.md)
+- [How to Design Kiosk Apps Using Kiosk Designer Pro](15313086319763-how-to-design-kiosk-apps-using-kiosk-designer-pro.md)
+- [Getting Started with Touch Screen Kiosks](31449657955347-getting-started-with-touch-screen-kiosks.md)
+- [Kiosk Setup Hub](44650391786131-kiosk-setup-hub.md)
+- [How to use Kiosk Lite (formerly known as Interactive Kiosk app)](360053993934-how-to-use-kiosk-lite-formerly-known-as-interactive-kiosk-app.md)
 
 ---
 

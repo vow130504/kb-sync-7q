@@ -31,7 +31,7 @@ This video shows the same setup for a lift-and-learn display with a Nexmosphere 
 
 - An OptiSigns **Engage** plan or higher. See [OptiSigns Pricing](https://www.optisigns.com/pricing).
 - Admin rights on the account, to set up External Communications.
-- A player with a USB port that runs on Windows, Linux, macOS, BrightSign, an OptiSigns Android Stick, or an Android device running the OptiSigns Android app installed from our website (not Google Play or Fire TV). See [How to Install OptiSigns as an APK File on Android Devices](https://support.optisigns.com/hc/en-us/articles/1500011891542). On non-OptiSigns Android devices, you'll need to approve a USB permission prompt on the screen.
+- A player with a USB port that runs on Windows, Linux, macOS, BrightSign, an OptiSigns Android Stick, or an Android device running the OptiSigns Android app installed from our website (not Google Play or Fire TV). See [How to Install OptiSigns as an APK File on Android Devices](1500011891542-how-to-install-optisigns-as-an-apk-file-on-android-devices.md). On non-OptiSigns Android devices, you'll need to approve a USB permission prompt on the screen.
 - An IoT sensor or controller that communicates over a serial connection, for example an Arduino board or a Nexmosphere controller, and its documentation. On Android, the sensor must connect over USB through a common USB serial chip: FTDI, Prolific PL2303, Silicon Labs CP210x, CH340/CH341, or a USB CDC device such as an Arduino.
 
 ---
@@ -192,7 +192,7 @@ When that rule fires, the player sends the command to the device.
 
 If the screen doesn't react to the sensor, check these first.
 
-- **Sensor Add-on isn't in the screen's settings** - The screen's player doesn't support the add-on. On an Android device, install the OptiSigns app from our website instead of Google Play or the Amazon Appstore, and pair the screen with it. See [How to Install OptiSigns as an APK File on Android Devices](https://support.optisigns.com/hc/en-us/articles/1500011891542).
+- **Sensor Add-on isn't in the screen's settings** - The screen's player doesn't support the add-on. On an Android device, install the OptiSigns app from our website instead of Google Play or the Amazon Appstore, and pair the screen with it. See [How to Install OptiSigns as an APK File on Android Devices](1500011891542-how-to-install-optisigns-as-an-apk-file-on-android-devices.md).
 - **The Trigger Event Viewer shows the sensor port as "not open"** - The player can't open the sensor. Check the cable, and that the COM port and baud rate match your sensor's documentation. On Android, also check that the sensor uses one of the supported USB serial chips listed under What You'll Need.
 - **The USB permission prompt was declined or closed** - Restart the OptiSigns app on the player, then select **OK** when Android asks again. Android may also ask again after the device restarts or the sensor is plugged back in.
 
@@ -206,11 +206,11 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 
 ## Related Articles
 
-- [Event logging and analytics for External Communication(RS-232)](https://support.optisigns.com/hc/en-us/articles/17342932920211?ref=related)
-- [AI Camera App - Quick Start](https://support.optisigns.com/hc/en-us/articles/27690296225555?ref=related)
+- [Event logging and analytics for External Communication(RS-232)](17342932920211-event-logging-and-analytics-for-external-communication-rs-232.md)
+- [AI Camera App - Quick Start](27690296225555-ai-camera-app-quick-start.md)
 - [Audience Intelligence (AI Camera) FAQs](360058259834-audience-intelligence-ai-camera-faqs.md)
-- [How to use the QR Scan-to-Interact (Touchless QR) app](https://support.optisigns.com/hc/en-us/articles/8899727608083?ref=related)
-- [How to use Kiosk Lite (formerly known as Interactive Kiosk app)](https://support.optisigns.com/hc/en-us/articles/360053993934?ref=related)
+- [How to use the QR Scan-to-Interact (Touchless QR) app](8899727608083-how-to-use-the-qr-scan-to-interact-touchless-qr-app.md)
+- [How to use Kiosk Lite (formerly known as Interactive Kiosk app)](360053993934-how-to-use-kiosk-lite-formerly-known-as-interactive-kiosk-app.md)
 
 ---
 Article URL: https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start

@@ -44,8 +44,8 @@ After Saving, you can preview the wall. It may take several seconds for the app 
 ## Related Articles
 
 - [How to Use the Currency Exchange App](360049156234-how-to-use-the-currency-exchange-app.md)
-- [How to use Market Index App](https://support.optisigns.com/hc/en-us/articles/360049155994?ref=related)
-- [How to Use the Stock App](https://support.optisigns.com/hc/en-us/articles/360044115513?ref=related)
+- [How to use Market Index App](360049155994-how-to-use-market-index-app.md)
+- [How to Use the Stock App](360044115513-how-to-use-the-stock-app.md)
 
 ---
 

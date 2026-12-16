@@ -37,10 +37,10 @@ You can preview how it looks on the right, and change between **Landscape** and 
 
 ## Related Articles
 
-- [How to Use the Advanced Website App](https://support.optisigns.com/hc/en-us/articles/5149077938835?ref=related)
-- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473?ref=related)
-- [How to Create a Scrolling Strip or Bar](https://support.optisigns.com/hc/en-us/articles/360026559613?ref=related)
-- [How to use Embed App](https://support.optisigns.com/hc/en-us/articles/360035815114?ref=related)
+- [How to Use the Advanced Website App](5149077938835-how-to-use-the-advanced-website-app.md)
+- [How to Use the Website App and Display URLs on OptiSigns](360016382473-how-to-use-the-website-app-and-display-urls-on-optisigns.md)
+- [How to Create a Scrolling Strip or Bar](360026559613-how-to-create-a-scrolling-strip-or-bar.md)
+- [How to use Embed App](360035815114-how-to-use-embed-app.md)
 - [How to Use the Website Screenshot app](10259143299219-how-to-use-the-website-screenshot-app.md)
 
 ---

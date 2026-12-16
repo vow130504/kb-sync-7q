@@ -33,11 +33,11 @@ Click **Save**.
 
 ## Related Articles
 
-- [How to Use the Advanced Website App](https://support.optisigns.com/hc/en-us/articles/5149077938835?ref=related)
-- [How to use the Web Scripting App](https://support.optisigns.com/hc/en-us/articles/1500012522362?ref=related)
-- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473?ref=related)
-- [How to use OptiSigns Screen Capture app](https://support.optisigns.com/hc/en-us/articles/6086986017299?ref=related)
-- [How to use Embed App](https://support.optisigns.com/hc/en-us/articles/360035815114?ref=related)
+- [How to Use the Advanced Website App](5149077938835-how-to-use-the-advanced-website-app.md)
+- [How to use the Web Scripting App](1500012522362-how-to-use-the-web-scripting-app.md)
+- [How to Use the Website App and Display URLs on OptiSigns](360016382473-how-to-use-the-website-app-and-display-urls-on-optisigns.md)
+- [How to use OptiSigns Screen Capture app](6086986017299-how-to-use-optisigns-screen-capture-app.md)
+- [How to use Embed App](360035815114-how-to-use-embed-app.md)
 
 ### **That's all!**
 

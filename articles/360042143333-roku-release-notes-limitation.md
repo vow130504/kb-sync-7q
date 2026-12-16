@@ -30,7 +30,7 @@ Since Roku is a device designed for streaming, it's limited in processing power,
 
 There are 2 ways to install OptiSigns Player on Roku:
 
-- [Normal channel/app](https://support.optisigns.com/hc/en-us/articles/360039566974-How-to-install-OptiSigns-Player-on-Roku-TVs) can play images, videos but cannot autostart
+- [Normal channel/app](360039566974-install-optisigns-as-channel-or-app-on-roku.md) can play images, videos but cannot autostart
 - [Screensaver](1500002383502-how-to-install-optisigns-as-screensaver-on-roku.md) can only play images
 
 In summary, currently, you can reliably use the OptiSigns app on Roku to display images slide shows, and playlists.

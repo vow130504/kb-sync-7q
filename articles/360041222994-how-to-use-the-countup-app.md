@@ -19,8 +19,8 @@ The CountUp app shows a timer that counts up from a date and time you pick. Show
 ## What You'll Need
 
 - An OptiSigns account - [**Standard Plan** or higher](https://www.optisigns.com/pricing)
-- An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
-- A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
+- An [OptiSigns-enabled device](360021855653-what-hardware-and-devices-are-supported.md)
+- A screen, set up and paired with OptiSigns ([see our Getting Started guide](18823504383891-optisigns-getting-started-guide.md))
 
 ---
 
@@ -161,9 +161,9 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 ## Related Articles
 
 - [How to Use the CountDown App](360041638433-how-to-use-the-countdown-app.md)
-- [How to Use the Facebook Counter App](https://support.optisigns.com/hc/en-us/articles/360044619014?ref=related)
-- [How to use Instagram Counter App](https://support.optisigns.com/hc/en-us/articles/360047501233?ref=related)
-- [How to Use the Simple Clock App](https://support.optisigns.com/hc/en-us/articles/360042950593?ref=related)
+- [How to Use the Facebook Counter App](360044619014-how-to-use-the-facebook-counter-app.md)
+- [How to use Instagram Counter App](360047501233-how-to-use-instagram-counter-app.md)
+- [How to Use the Simple Clock App](360042950593-how-to-use-the-simple-clock-app.md)
 - [How to Create and Use the Split Screen App](360026559573-how-to-create-and-use-the-split-screen-app.md)
 
 ---

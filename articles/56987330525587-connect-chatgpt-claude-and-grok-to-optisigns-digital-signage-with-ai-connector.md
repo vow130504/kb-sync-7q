@@ -193,7 +193,7 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 ## Related Articles
 
 - [AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector](57688527779219-ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md)
-- [Build Integrations Using the OptiSigns Enterprise App](https://support.optisigns.com/hc/en-us/articles/13320135306515?ref=related)
+- [Build Integrations Using the OptiSigns Enterprise App](13320135306515-build-integrations-using-the-optisigns-enterprise-app.md)
 - [How to Integrate API and Publish API Data via OptiSync](22875592994195-how-to-integrate-api-and-publish-api-data-via-optisync.md)
 - [OptiDev Add-on - Free Trial and Pricing](54095075680275-optidev-add-on-free-trial-and-pricing.md)
 

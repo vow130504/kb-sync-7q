@@ -11,16 +11,16 @@ This is usually caused by:
 
 Any changes made to the device on the portal while the device is offline will be applied the next time it comes online.
 
-If you'd like to make sure your OptiSigns app boots up when your device is turned on, see [this article.](https://support.optisigns.com/hc/en-us/articles/360025626853-How-to-start-OptiSigns-automatically-when-devices-boot-up)
+If you'd like to make sure your OptiSigns app boots up when your device is turned on, see [this article.](360025626853-how-to-start-optisigns-automatically-when-devices-boot-up.md)
 
 ---
 
 ## Related Articles
 
-- [How to start OptiSigns automatically when devices boot up](https://support.optisigns.com/hc/en-us/articles/360025626853?ref=related)
+- [How to start OptiSigns automatically when devices boot up](360025626853-how-to-start-optisigns-automatically-when-devices-boot-up.md)
 - [What happen if internet connection is lost?](360016376793-what-happen-if-internet-connection-is-lost.md)
-- [OptiStick Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/40147900639891?ref=related)
-- [Show Offline Indicator Feature](https://support.optisigns.com/hc/en-us/articles/12498801963027?ref=related)
+- [OptiStick Troubleshooting Guide](40147900639891-optistick-troubleshooting-guide.md)
+- [Show Offline Indicator Feature](12498801963027-show-offline-indicator-feature.md)
 - [Edit Screen: What does each option do?](360048914673-edit-screen-what-does-each-option-do.md)
 
 ## That's all!

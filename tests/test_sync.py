@@ -1,7 +1,7 @@
 from types import SimpleNamespace as NS
 
 from kbsync.markdown import Doc
-from kbsync.sync import FileSearchSync, build_plan, estimate_chunks
+from kbsync.sync import FileSearchSync, build_plan, cap_plan, estimate_chunks
 
 
 def mkdoc(aid, text):
@@ -73,3 +73,28 @@ def test_end_to_end_delta(monkeypatch):
     s.apply(build_plan([mkdoc("2", "b2")], s.remote_index(), True))
     assert article_ids(client) == ["2"]
     assert len(client.docs) == 1
+
+
+def test_cap_plan_prioritises_updates_and_defers_the_rest():
+    docs = [mkdoc(str(i), f"v{i}") for i in range(6)]
+    remote = {"0": {"name": "d0", "hash": "old"}, "1": {"name": "d1", "hash": "old"}}  # 0,1 changed; 2-5 new
+    p = cap_plan(build_plan(docs, remote, allow_delete=False), 3)
+    assert [d.article_id for d, _ in p.update] == ["0", "1"]
+    assert [d.article_id for d in p.add] == ["2"]
+    assert [d.article_id for d in p.deferred] == ["3", "4", "5"]
+
+
+def test_cap_plan_no_budget_means_no_cap():
+    docs = [mkdoc(str(i), "x") for i in range(4)]
+    p = cap_plan(build_plan(docs, {}, allow_delete=False), None)
+    assert len(p.add) == 4 and p.deferred == []
+
+
+def test_backlog_drains_over_several_runs(monkeypatch):
+    monkeypatch.setenv("UPLOAD_DELAY_S", "0")
+    client = FakeGemini()
+    s = FileSearchSync(client)
+    docs = [mkdoc(str(i), "x") for i in range(5)]
+    for expected_in_store in (2, 4, 5):  # budget of 2 per run, like three daily runs
+        s.apply(cap_plan(build_plan(docs, s.remote_index(), True), 2))
+        assert len(client.docs) == expected_in_store

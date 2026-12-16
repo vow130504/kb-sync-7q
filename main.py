@@ -21,7 +21,7 @@ from dotenv import load_dotenv
 from kbsync.config import env_int
 from kbsync.markdown import article_to_doc, filename_for
 from kbsync.scraper import fetch_articles
-from kbsync.sync import FileSearchSync, build_plan, estimate_chunks
+from kbsync.sync import FileSearchSync, build_plan, cap_plan, estimate_chunks
 
 log = logging.getLogger("kb-sync")
 
@@ -29,6 +29,12 @@ log = logging.getLogger("kb-sync")
 def parse_args(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--limit", type=int, default=env_int("ARTICLE_LIMIT", 0) or None)
+    p.add_argument(
+        "--max-uploads",
+        type=int,
+        default=env_int("MAX_UPLOADS_PER_RUN", 0) or None,
+        help="embed at most N docs per run; the rest is deferred to the next run (quota guard)",
+    )
     p.add_argument("--locale", default=os.getenv("LOCALE", "en-us"))
     p.add_argument("--out-dir", default=os.getenv("OUT_DIR", "articles"))
     p.add_argument("--artifact", default=os.getenv("ARTIFACT_PATH", "artifacts/last_run.json"))
@@ -40,6 +46,8 @@ def parse_args(argv=None):
 def main(argv=None) -> int:
     load_dotenv()
     logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"), format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+    logging.getLogger("httpx2").setLevel(logging.WARNING)
+    
     args = parse_args(argv)
     started = time.time()
 
@@ -77,7 +85,7 @@ def main(argv=None) -> int:
         sync = FileSearchSync(genai.Client(api_key=api_key), store_name=os.getenv("FILE_SEARCH_STORE") or None)
         remote = sync.remote_index()
         # only delete remote articles when we did a full (unlimited) scrape
-        plan = build_plan(docs, remote, allow_delete=args.limit is None)
+        plan = cap_plan(build_plan(docs, remote, allow_delete=args.limit is None), args.max_uploads)
         chunks = sync.apply(plan)
         summary.update(
             file_search_store=sync.store,
@@ -85,6 +93,7 @@ def main(argv=None) -> int:
             updated=len(plan.update),
             skipped=len(plan.skip),
             deleted=len(plan.delete),
+            deferred=len(plan.deferred),
             files_embedded=len(plan.add) + len(plan.update),
             chunks_embedded_estimated=chunks,
             changed=[d.filename for d in plan.add] + [d.filename for d, _ in plan.update],

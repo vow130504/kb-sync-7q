@@ -49,6 +49,27 @@ class Plan:
     update: list[tuple[Doc, str]] = field(default_factory=list)  # (doc, old remote document name)
     skip: list[Doc] = field(default_factory=list)
     delete: list[tuple[str, str]] = field(default_factory=list)  # (article_id, remote document name)
+    deferred: list[Doc] = field(default_factory=list)  # over this run's upload budget -> next run
+
+
+def cap_plan(plan: Plan, max_uploads: int | None) -> Plan:
+    """Limit how many documents one run may embed (protects the free-tier quota).
+
+    Updates go first (keep existing answers fresh), then new articles. Whatever
+    doesn't fit is *deferred*: it isn't in the store yet, so the next run's delta
+    picks it up automatically - the backlog drains over a few daily runs.
+    """
+    if not max_uploads or max_uploads <= 0:
+        return plan
+    room = max_uploads
+    keep_update, plan.update = plan.update[:room], plan.update[room:]
+    room -= len(keep_update)
+    deferred = [d for d, _ in plan.update]  # updates that didn't fit
+    deferred += plan.add[room:]
+    plan.add = plan.add[:room]
+    plan.update = keep_update
+    plan.deferred = deferred
+    return plan
 
 
 def build_plan(docs: list[Doc], remote: dict[str, dict], allow_delete: bool) -> Plan:

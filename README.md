@@ -44,7 +44,7 @@ order: a busy (503) or rate-limited (429) model falls back to the next; auth err
 
 ## Daily job
 GitHub Actions cron, 01:00 UTC, runs the same Docker image (free, public logs). The image runs unchanged on DigitalOcean/Railway/Render.
-Logs: **[LINK TO ACTIONS RUNS]** · each run page shows the JSON summary and the `last-run` artefact.
+Logs: [all runs](https://github.com/vow130504/kb-sync-7q/actions/workflows/daily.yml) · [example run](https://github.com/vow130504/kb-sync-7q/actions/runs/49856464990) — each run page shows the JSON summary and the `last-run` artefact.
 
 Re-run after the full sync (399 articles, nothing changed → nothing re-embedded):
 ```

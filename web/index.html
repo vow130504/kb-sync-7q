@@ -24,7 +24,7 @@ document.getElementById('f').onsubmit = async e => {
   add(text,'u'); const wait=add('…','b');
   try{
     const r = await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:text,history})});
-    if(!r.ok) throw new Error(r.status); const j=await r.json(); history.push({role:'user',text},{role:'model',text:j.answer}); history=history.slice(-10); wait.innerHTML=linkify(j.answer);
-  }catch(err){ wait.textContent='Error: '+err.message; }
+    const j=await r.json().catch(()=>({})); if(!r.ok) throw new Error(j.error || ('HTTP '+r.status)); history.push({role:'user',text},{role:'model',text:j.answer}); history=history.slice(-10); wait.innerHTML=linkify(j.answer);
+  }catch(err){ wait.textContent='⚠️ '+err.message; }
 };
 </script></body></html>
